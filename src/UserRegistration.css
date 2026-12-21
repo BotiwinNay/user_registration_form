@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+}
+
+.registration {
+  box-sizing: border-box;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
+  text-align: left;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #444;
+  background: #fff;
+}
+
+.registration *,
+.registration *::before,
+.registration *::after {
+  box-sizing: border-box;
+}
+
+.registration h1 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.registration hr {
+  margin: 12px 0;
+  border: 0;
+  border-top: 1px solid #aaa;
+}
+
+/* Label column on the left, field on the right */
+.registration .row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  align-items: center;
+  gap: 8px;
+}
+
+.registration form .row {
+  margin-bottom: 10px;
+}
+
+.registration input[type="text"],
+.registration select {
+  padding: 6px 8px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  border: 1px solid #555;
+  border-radius: 4px;
+}
+
+.registration input[type="text"] {
+  width: 100%;
+  max-width: 260px;
+}
+
+.registration select {
+  justify-self: start;
+  min-width: 180px;
+}
+
+.registration .options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.registration .options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.registration .options input {
+  margin: 0;
+}
+
+.registration .actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.registration button {
+  padding: 8px 20px;
+  font: inherit;
+  border: 1px solid #555;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.registration button[type="reset"] {
+  color: #444;
+  background: #ddd;
+}
+
+.registration button[type="submit"] {
+  color: #fff;
+  background: #0000ee;
+  border-color: #0000aa;
+}
+
+.registration button:hover {
+  filter: brightness(0.92);
+}
+
+.registration .result {
+  margin: 24px 0 0;
+}
+
+.registration .result .row {
+  padding: 3px 0;
+}
+
+.registration .result dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .registration .row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
